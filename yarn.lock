@@ -307,10 +307,10 @@
   optionalDependencies:
     lmdb "3.4.4"
 
-"@angular/cdk@^20.2.12", "@angular/cdk@20.2.12":
-  version "20.2.12"
-  resolved "https://registry.npmjs.org/@angular/cdk/-/cdk-20.2.12.tgz"
-  integrity sha512-hz8GtiMy3N9/e8407ZfrByHD5GEC4SkWtxyUknWuTM9P88AOie0jDZ6CfQg9gQ0OJX+6BAbJV3RpYZA1uzNUqA==
+"@angular/cdk@^21.1.0", "@angular/cdk@21.1.0":
+  version "21.1.0"
+  resolved "https://registry.npmjs.org/@angular/cdk/-/cdk-21.1.0.tgz"
+  integrity sha512-zvV37HPKhtu0bOfuK0IhjKKq++Xb57Z11uZYZJI34BZnZ5y1TPhJpcmrHhjb2uKUNfDvePUqhlnIlKAXHSBIhw==
   dependencies:
     parse5 "^8.0.0"
     tslib "^2.3.0"
@@ -340,7 +340,7 @@
     yargs "18.0.0"
     zod "4.3.5"
 
-"@angular/common@^17.1.2", "@angular/common@^20.0.0 || ^21.0.0", "@angular/common@^21.1.0", "@angular/common@21.1.0":
+"@angular/common@^17.1.2", "@angular/common@^21.0.0 || ^22.0.0", "@angular/common@^21.1.0", "@angular/common@21.1.0":
   version "21.1.0"
   resolved "https://registry.npmjs.org/@angular/common/-/common-21.1.0.tgz"
   integrity sha512-hL3Chp51TU9iBcIfkNtoBS1wuseP1gsyDW2IFtK5HUpAVhbso9B3fdCaDTFkU98A2unluo2YgzI6D/6IS6N+1g==
@@ -368,14 +368,14 @@
   dependencies:
     tslib "^2.3.0"
 
-"@angular/core@^17.1.2", "@angular/core@^20.0.0", "@angular/core@^20.0.0 || ^21.0.0", "@angular/core@^21.0.0", "@angular/core@^21.1.0", "@angular/core@21.1.0":
+"@angular/core@^17.1.2", "@angular/core@^21.0.0", "@angular/core@^21.0.0 || ^22.0.0", "@angular/core@^21.1.0", "@angular/core@21.1.0":
   version "21.1.0"
   resolved "https://registry.npmjs.org/@angular/core/-/core-21.1.0.tgz"
   integrity sha512-QTl9s8GYNN0pt1k3GE6UVlfe6zWtfdykhfchinKq2YJywQ6LBM4UcZgoc56YkgscmyrRFYrr4JYUJjlzTF57+A==
   dependencies:
     tslib "^2.3.0"
 
-"@angular/forms@^20.0.0 || ^21.0.0", "@angular/forms@^21.1.0":
+"@angular/forms@^21.0.0 || ^22.0.0", "@angular/forms@^21.1.0":
   version "21.1.0"
   resolved "https://registry.npmjs.org/@angular/forms/-/forms-21.1.0.tgz"
   integrity sha512-1Qxsu2cQhraKe2dKzIVm7no1qWi76QsXVwY7+VGKRYG7p+fKaFmnr7oU5EbJL66TsFzCb8mDGxLGikS+YE+X/g==
@@ -388,10 +388,10 @@
   resolved "https://registry.npmjs.org/@angular/language-service/-/language-service-21.1.0.tgz"
   integrity sha512-xl6wdJCmC/2tkkWeBxir/szDSnNXFtlnaONVG7GViIT++xksh7PNQXt90pnFrP1hSZDAZ41TnWYlWHvFVQRIMQ==
 
-"@angular/material@^20.2.12":
-  version "20.2.12"
-  resolved "https://registry.npmjs.org/@angular/material/-/material-20.2.12.tgz"
-  integrity sha512-DVenIZmV87qhDBlI2Xv3Z+b+IFI1s4wcZsFrzDi1FBMxKLsltJwMHf4SAmuqY0Mm/2Vw7HEZlfE130TuqjG8Ig==
+"@angular/material@^21.1.0":
+  version "21.1.0"
+  resolved "https://registry.npmjs.org/@angular/material/-/material-21.1.0.tgz"
+  integrity sha512-VFWUQMU5Rm8w6uW5+FcMbsDvHMmhviVxPsKAFdinJ4ySbm5c6z9c64nhlYCNRswRgLB1VcoVxEWitP77LUagYg==
   dependencies:
     tslib "^2.3.0"
 
@@ -402,7 +402,7 @@
   dependencies:
     tslib "^2.3.0"
 
-"@angular/platform-browser@^20.0.0 || ^21.0.0", "@angular/platform-browser@^21.0.0", "@angular/platform-browser@^21.1.0", "@angular/platform-browser@21.1.0":
+"@angular/platform-browser@^21.0.0", "@angular/platform-browser@^21.0.0 || ^22.0.0", "@angular/platform-browser@^21.1.0", "@angular/platform-browser@21.1.0":
   version "21.1.0"
   resolved "https://registry.npmjs.org/@angular/platform-browser/-/platform-browser-21.1.0.tgz"
   integrity sha512-Drkal25x+OuRQosAE/cL4uM5WDmgFehanCpsjQ1jGp6Rxoad6Q5Do1uQAE3qgMKHL1aqCPZ+uWzcVVG+Bn1ddg==
@@ -1324,10 +1324,10 @@
     "@babel/helper-string-parser" "^7.27.1"
     "@babel/helper-validator-identifier" "^7.28.5"
 
-"@cesium/engine@^22.0.0":
-  version "22.0.0"
-  resolved "https://registry.npmjs.org/@cesium/engine/-/engine-22.0.0.tgz"
-  integrity sha512-7hYwgzu5MYD7TryiZoXz6EvNk6YaBgT1y10L8iHQcKwmv6EPone46C8YGBerYb3uUHR21qmbmDWMSN7xGpBUiw==
+"@cesium/engine@^22.2.0":
+  version "22.2.0"
+  resolved "https://registry.npmjs.org/@cesium/engine/-/engine-22.2.0.tgz"
+  integrity sha512-tMy65eWMJ/s0h38jeY5zBaqN5isEyx+u6JPNXNvuafF9FjTDYGjjSevgMr5iKF8LqjaxtQ3/PuWMimjvgv3ECw==
   dependencies:
     "@cesium/wasm-splats" "^0.1.0-alpha.2"
     "@spz-loader/core" "0.3.0"
@@ -1335,7 +1335,7 @@
     "@zip.js/zip.js" "^2.8.1"
     autolinker "^4.0.0"
     bitmap-sdf "^1.0.3"
-    dompurify "^3.0.2"
+    dompurify "^3.3.0"
     draco3d "^1.5.1"
     earcut "^3.0.0"
     grapheme-splitter "^1.0.4"
@@ -1344,9 +1344,9 @@
     ktx-parse "^1.0.0"
     lerc "^2.0.0"
     mersenne-twister "^1.1.0"
-    meshoptimizer "^0.25.0"
+    meshoptimizer "^1.0.1"
     pako "^2.0.4"
-    protobufjs "^7.1.0"
+    protobufjs "^8.0.0"
     rbush "^4.0.1"
     topojson-client "^3.1.0"
     urijs "^1.19.7"
@@ -1356,12 +1356,12 @@
   resolved "https://registry.npmjs.org/@cesium/wasm-splats/-/wasm-splats-0.1.0-alpha.2.tgz"
   integrity sha512-t9pMkknv31hhIbLpMa8yPvmqfpvs5UkUjgqlQv9SeO8VerCXOYnyP8/486BDaFrztM0A7FMbRjsXtNeKvqQghA==
 
-"@cesium/widgets@^14.0.0":
-  version "14.0.0"
-  resolved "https://registry.npmjs.org/@cesium/widgets/-/widgets-14.0.0.tgz"
-  integrity sha512-XjYHO2nBPJ0I6qZTTOZ7RnM0OUWgWxtwgc6QCQnOUifR98VEZfDZjQywIlt3nhIXTTcc8EaYhfYsym73n169zQ==
+"@cesium/widgets@^14.2.0":
+  version "14.2.0"
+  resolved "https://registry.npmjs.org/@cesium/widgets/-/widgets-14.2.0.tgz"
+  integrity sha512-Q+FrDynEwh1mxtdwN+uFzi2X4qIeoYwq0TnH/sdo0jhTPiM7qNYLiF2jmc0zxHRQFTOR1Sdzk3dqv60qjD0n5A==
   dependencies:
-    "@cesium/engine" "^22.0.0"
+    "@cesium/engine" "^22.2.0"
     nosleep.js "^0.12.0"
 
 "@colors/colors@1.5.0":
@@ -1481,12 +1481,12 @@
   resolved "https://registry.npmjs.org/@esbuild/darwin-arm64/-/darwin-arm64-0.27.2.tgz"
   integrity sha512-davCD2Zc80nzDVRwXTcQP/28fiJbcOwvdolL0sOiOsbwBa72kegmVU0Wrh1MYrbuCL98Omp5dVhQFWRKR2ZAlg==
 
-"@fortawesome/angular-fontawesome@3.0.0":
-  version "3.0.0"
-  resolved "https://registry.npmjs.org/@fortawesome/angular-fontawesome/-/angular-fontawesome-3.0.0.tgz"
-  integrity sha512-+8Dd6DoJnqArfrZ5NvjHyRL64IIkTigXclbOOcFdYQ8/WFERQUDaEU6SAV8Q0JBpJhMS1McED7YCOCAE6SIVyA==
+"@fortawesome/angular-fontawesome@4.0.0":
+  version "4.0.0"
+  resolved "https://registry.npmjs.org/@fortawesome/angular-fontawesome/-/angular-fontawesome-4.0.0.tgz"
+  integrity sha512-TCqHqT5ovFY1A4RgMpoBUgS+RX3OVs39+CzHFgzDhbCPAopOa26J748TZJcuZwJAvGAk9tbWeVEmWuLByINAeg==
   dependencies:
-    "@fortawesome/fontawesome-svg-core" "^7.0.0"
+    "@fortawesome/fontawesome-svg-core" "^7.1.0"
     tslib "^2.8.1"
 
 "@fortawesome/fontawesome-common-types@7.1.0":
@@ -1494,7 +1494,7 @@
   resolved "https://registry.npmjs.org/@fortawesome/fontawesome-common-types/-/fontawesome-common-types-7.1.0.tgz"
   integrity sha512-l/BQM7fYntsCI//du+6sEnHOP6a74UixFyOYUyz2DLMXKx+6DEhfR3F2NYGE45XH1JJuIamacb4IZs9S0ZOWLA==
 
-"@fortawesome/fontawesome-svg-core@^7.0.0", "@fortawesome/fontawesome-svg-core@^7.1.0":
+"@fortawesome/fontawesome-svg-core@^7.1.0":
   version "7.1.0"
   resolved "https://registry.npmjs.org/@fortawesome/fontawesome-svg-core/-/fontawesome-svg-core-7.1.0.tgz"
   integrity sha512-fNxRUk1KhjSbnbuBxlWSnBLKLBNun52ZBTcs22H/xEEzM6Ap81ZFTQ4bZBxVQGQgVY0xugKGoRcCbaKjLQ3XZA==
@@ -2751,9 +2751,9 @@
   integrity sha512-GpSwvyXOcOOlV70vbnzjj4fW5xW/FdUF6nQEt1ENy7m4ZCczi1+/buVUPAqmGfqznsORNFzUMjctTIp8a9tuCQ==
 
 "@zip.js/zip.js@^2.8.1":
-  version "2.8.10"
-  resolved "https://registry.npmjs.org/@zip.js/zip.js/-/zip.js-2.8.10.tgz"
-  integrity sha512-WVywWK8HSttmFFYSih7lUjjaV4zGzMxy992y0tHrZY4Wf9x/uNBA/XJ50RvfGjuuJKti4yueEHA2ol2pOq6VDg==
+  version "2.8.15"
+  resolved "https://registry.npmjs.org/@zip.js/zip.js/-/zip.js-2.8.15.tgz"
+  integrity sha512-HZKJLFe4eGVgCe9J87PnijY7T1Zn638bEHS+Fm/ygHZozRpefzWcOYfPaP52S8pqk9g4xN3+LzMDl3Lv9dLglA==
 
 abbrev@^4.0.0:
   version "4.0.0"
@@ -3254,13 +3254,13 @@ caniuse-lite@^1.0.30001759, caniuse-lite@^1.0.30001760:
   resolved "https://registry.npmjs.org/caniuse-lite/-/caniuse-lite-1.0.30001765.tgz"
   integrity sha512-LWcNtSyZrakjECqmpP4qdg0MMGdN368D7X8XvvAqOcqMv0RxnlqVKZl2V6/mBR68oYMxOZPLw/gO7DuisMHUvQ==
 
-cesium@1.135.0:
-  version "1.135.0"
-  resolved "https://registry.npmjs.org/cesium/-/cesium-1.135.0.tgz"
-  integrity sha512-U0OuU9pim7ezTns0OVVw199NdMhJzuZWKRKRwQdRbBQH74Q8pmU0FLpQ/Xv94pzvCqJxxqdtziM2JGHa43xzcg==
+cesium@1.137.0:
+  version "1.137.0"
+  resolved "https://registry.npmjs.org/cesium/-/cesium-1.137.0.tgz"
+  integrity sha512-mi8wMoHkkNWHdhAjyFUURom9r8Y6iUMr2307DwQ24MF3ZXSrL6yhsrTTAT+AiKrwcqEPqoe38y+qrFE0FA7iUg==
   dependencies:
-    "@cesium/engine" "^22.0.0"
-    "@cesium/widgets" "^14.0.0"
+    "@cesium/engine" "^22.2.0"
+    "@cesium/widgets" "^14.2.0"
 
 chalk@^2.3.0:
   version "2.4.2"
@@ -3897,10 +3897,10 @@ domhandler@^5.0.2, domhandler@^5.0.3:
   dependencies:
     domelementtype "^2.3.0"
 
-dompurify@^3.0.2:
-  version "3.3.0"
-  resolved "https://registry.npmjs.org/dompurify/-/dompurify-3.3.0.tgz"
-  integrity sha512-r+f6MYR1gGN1eJv0TVQbhA7if/U7P87cdPl3HN5rikqaBSBxLiCb/b9O+2eG0cxz0ghyU+mU1QkbsOwERMYlWQ==
+dompurify@^3.3.0:
+  version "3.3.1"
+  resolved "https://registry.npmjs.org/dompurify/-/dompurify-3.3.1.tgz"
+  integrity sha512-qkdCKzLNtrgPFP1Vo+98FRzJnBRGe4ffyCea9IwHB1fyxPOeNTHpLKYGd4Uk9xvNoH0ZoOjwZxNptyMwqrId1Q==
   optionalDependencies:
     "@types/trusted-types" "^2.0.7"
 
@@ -5939,10 +5939,10 @@ mersenne-twister@^1.1.0:
   resolved "https://registry.npmjs.org/mersenne-twister/-/mersenne-twister-1.1.0.tgz"
   integrity sha512-mUYWsMKNrm4lfygPkL3OfGzOPTR2DBlTkBNHM//F6hGp8cLThY897crAlk3/Jo17LEOOjQUrNAx6DvgO77QJkA==
 
-meshoptimizer@^0.25.0:
-  version "0.25.0"
-  resolved "https://registry.npmjs.org/meshoptimizer/-/meshoptimizer-0.25.0.tgz"
-  integrity sha512-ewwuAo3ujPZ7T3Y2oTkEoLlXvNOqnr0cjyAxfv5djXJqwD9QlxDDO0qGtsqB4Z9QUVvhruKXg9q/xfK9I5S1xQ==
+meshoptimizer@^1.0.1:
+  version "1.0.1"
+  resolved "https://registry.npmjs.org/meshoptimizer/-/meshoptimizer-1.0.1.tgz"
+  integrity sha512-Vix+QlA1YYT3FwmBBZ+49cE5y/b+pRrcXKqGpS5ouh33d3lSp2PoTpCw19E0cKDFWalembrHnIaZetf27a+W2g==
 
 methods@~1.1.2:
   version "1.1.2"
@@ -6932,10 +6932,10 @@ promise-retry@^2.0.1:
     err-code "^2.0.2"
     retry "^0.12.0"
 
-protobufjs@^7.1.0:
-  version "7.5.4"
-  resolved "https://registry.npmjs.org/protobufjs/-/protobufjs-7.5.4.tgz"
-  integrity sha512-CvexbZtbov6jW2eXAvLukXjXUW1TzFaivC46BpWc/3BpcCysb5Vffu+B3XHMm8lVEuy2Mm4XGex8hBSg1yapPg==
+protobufjs@^8.0.0:
+  version "8.0.0"
+  resolved "https://registry.npmjs.org/protobufjs/-/protobufjs-8.0.0.tgz"
+  integrity sha512-jx6+sE9h/UryaCZhsJWbJtTEy47yXoGNYI4z8ZaRncM0zBKeRqjO2JEcOUYwrYGb1WLhXM1FfMzW3annvFv0rw==
   dependencies:
     "@protobufjs/aspromise" "^1.1.2"
     "@protobufjs/base64" "^1.1.2"
