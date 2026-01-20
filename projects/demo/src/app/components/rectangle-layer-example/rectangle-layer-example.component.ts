@@ -1,6 +1,6 @@
 import { BehaviorSubject, Observable } from 'rxjs';
 import { Component, OnInit, ViewChild } from '@angular/core';
-import { AcEntity, AcLayerComponent, AcNotification, ActionType } from 'angular-cesium';
+import { AcEntity, AcLayerComponent, AcNotification, ActionType } from '@greenmice/ngx-cesium';
 
 @Component({
     selector: 'rectangle-layer-example',

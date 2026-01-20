@@ -9,7 +9,7 @@ import {
   CesiumEvent,
   CesiumEventModifier,
   SelectionManagerService
-} from 'angular-cesium';
+} from '@greenmice/ngx-cesium';
 import { Observable, from as observableFrom } from 'rxjs';
 
 class MyEntity extends AcEntity {

@@ -1,5 +1,5 @@
 import { Component, OnInit, ViewChild } from '@angular/core';
-import { AcLayerComponent, AcNotification, ActionType } from 'angular-cesium';
+import { AcLayerComponent, AcNotification, ActionType } from '@greenmice/ngx-cesium';
 import { Observable } from 'rxjs';
 import { MockDataProviderService } from '../../utils/services/dataProvider/mock-data-provider.service';
 import { map } from 'rxjs/operators';

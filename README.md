@@ -1,18 +1,17 @@
-# Angular-Cesium
+# @greenmice/ngx-cesium
 <img src="https://preview.ibb.co/cpDuwF/angular_cesium.png" width=150 alt="Drawing" style="margin:10"/>
 
-[![CircleCI](https://circleci.com/gh/articodeltd/angular-cesium.svg?style=shield)](https://circleci.com/gh/articodeltd/angular-cesium)
-[![npm version](https://img.shields.io/npm/v/angular-cesium.svg?style=flat-square)](https://www.npmjs.com/package/angular-cesium)
+[![npm version](https://img.shields.io/npm/v/@greenmice/ngx-cesium.svg?style=flat-square)](https://www.npmjs.com/package/@greenmice/ngx-cesium)
 
 Create amazing mapping applications using Cesium and Angular components.
-Angular-Cesium is focused on high performance and simple usage.
-Check out our [Docs](https://docs.angular-cesium.com) and our blog post [Intro to angular-cesium](https://cesium.com/blog/2019/03/28/angular-cesium/).
+ngx-cesium is focused on high performance and simple usage.
+Check out the original [Docs](https://docs.angular-cesium.com) and the blog post [Intro to angular-cesium](https://cesium.com/blog/2019/03/28/angular-cesium/).
 
 ## Getting started
-#### If you are using Angular CLI, you can add the angular-cesium library using schematics
-+ add `angular-cesium`:
+#### If you are using Angular CLI, you can add the library using schematics
++ add `@greenmice/ngx-cesium`:
   ```bash
-  $ ng add angular-cesium
+  $ ng add @greenmice/ngx-cesium
   ```
 #### Manual installation details [here](https://docs.angular-cesium.com/getting-started/installation).
 
@@ -148,7 +147,7 @@ ngx-cesium supports integration of multiple maps, for more details [here](https:
 
 Component Usage:
 ```javascript
-  import{ MapLayerProviderOptions } from 'angular-cesium'
+  import{ MapLayerProviderOptions } from '@greenmice/ngx-cesium'
   @Component(...)
   class SomeComponent{
     mapboxStyleImageryProvider = MapLayerProviderOptions.MapboxStyleImageryProvider

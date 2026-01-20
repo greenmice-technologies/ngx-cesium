@@ -10,7 +10,7 @@ import {
   PointEditorObservable,
   PointEditUpdate,
   PointsEditorService
-} from 'angular-cesium';
+} from '@greenmice/ngx-cesium';
 import { defaultLabelProps } from 'projects/angular-cesium/src/public_api';
 
 @Component({

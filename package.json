@@ -3,7 +3,10 @@
   "version": "21.0.0",
   "license": "MIT",
   "description": "Angular library for working with Cesium.",
-  "repository": "https://github.com/greenmice-technologies/angular-cesium",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/greenmice-technologies/angular-cesium.git"
+  },
   "keywords": [
     "Angular",
     "Cesium",

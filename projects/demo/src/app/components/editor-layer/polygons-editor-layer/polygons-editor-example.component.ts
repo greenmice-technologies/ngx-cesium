@@ -8,7 +8,7 @@ import {
   PolygonEditorObservable,
   PolygonEditUpdate,
   PolygonsEditorService
-} from 'angular-cesium';
+} from '@greenmice/ngx-cesium';
 
 @Component({
     selector: 'polygons-editor-example',

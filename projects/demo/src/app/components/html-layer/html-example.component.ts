@@ -1,6 +1,6 @@
 import { from, from as observableFrom, Observable, Subject } from 'rxjs';
 import { AfterViewInit, Component, OnInit, ViewChild } from '@angular/core';
-import { AcLayerComponent, AcNotification, ActionType } from 'angular-cesium';
+import { AcLayerComponent, AcNotification, ActionType } from '@greenmice/ngx-cesium';
 
 @Component({
     selector: 'html-layer-example',

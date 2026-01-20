@@ -7,7 +7,7 @@ import {
   PolylineEditUpdate,
   RectangleEditorObservable, RectangleEditUpdate,
   RectanglesEditorService
-} from 'angular-cesium';
+} from '@greenmice/ngx-cesium';
 
 @Component({
     selector: 'rectangle-editor-example',

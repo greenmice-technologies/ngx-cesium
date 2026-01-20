@@ -1,5 +1,5 @@
 import { Component, OnInit } from '@angular/core';
-import { AcNotification, ActionType } from 'angular-cesium';
+import { AcNotification, ActionType } from '@greenmice/ngx-cesium';
 import { map } from 'rxjs/operators';
 import { from, Observable } from 'rxjs';
 

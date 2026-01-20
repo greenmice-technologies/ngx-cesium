@@ -10,7 +10,7 @@ import {
   RangeAndBearingComponent,
   RectanglesEditorService,
   ZoomToRectangleService
-} from 'angular-cesium';
+} from '@greenmice/ngx-cesium';
 
 @Component({
     selector: 'toolbar-example',

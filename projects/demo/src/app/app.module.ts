@@ -1,7 +1,7 @@
 import { BrowserModule } from '@angular/platform-browser';
 import { NgModule } from '@angular/core';
 import { AppComponent } from './app.component';
-import { AngularCesiumModule, AngularCesiumWidgetsModule } from 'angular-cesium';
+import { AngularCesiumModule, AngularCesiumWidgetsModule } from '@greenmice/ngx-cesium';
 import { BrowserAnimationsModule } from '@angular/platform-browser/animations';
 import { FormsModule } from '@angular/forms';
 import { LabelLayerExampleComponent } from './components/label-layer-example/label-layer-example.component';

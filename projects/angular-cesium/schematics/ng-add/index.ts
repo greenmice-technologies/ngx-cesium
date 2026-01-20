@@ -137,13 +137,13 @@ function addModuleImportToRootModule() {
       moduleSource as any,
       modulePath,
       'AngularCesiumModule.forRoot()',
-      'angular-cesium'
+      '@greenmice/ngx-cesium'
     ).concat(
       addImportToModule(
         moduleSource as any,
         modulePath,
         'AngularCesiumWidgetsModule',
-        'angular-cesium'
+        '@greenmice/ngx-cesium'
       )
     );
     const recorder = tree.beginUpdate(modulePath);

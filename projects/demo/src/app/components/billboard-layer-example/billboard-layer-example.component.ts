@@ -1,6 +1,6 @@
 import { from, Observable } from 'rxjs';
 import { AfterViewInit, Component, OnInit } from '@angular/core';
-import { AcNotification, ActionType } from 'angular-cesium';
+import { AcNotification, ActionType } from '@greenmice/ngx-cesium';
 import { map } from 'rxjs/operators';
 import { MockDataProviderService } from '../../utils/services/dataProvider/mock-data-provider.service';
 

@@ -2,7 +2,7 @@
   "$schema": "../../../node_modules/@angular-devkit/schematics/collection-schema.json",
   "schematics": {
     "ng-add": {
-      "description": "Add angular-cesium to the project.",
+      "description": "Add @greenmice/ngx-cesium to the project.",
       "factory": "./ng-add/index#ngAdd"
     }
   }

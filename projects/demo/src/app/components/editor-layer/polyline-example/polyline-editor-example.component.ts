@@ -10,7 +10,7 @@ import {
   PolylineEditorObservable,
   PolylineEditUpdate,
   PolylinesEditorService
-} from 'angular-cesium';
+} from '@greenmice/ngx-cesium';
 
 @Component({
     selector: 'polyline-editor-example',

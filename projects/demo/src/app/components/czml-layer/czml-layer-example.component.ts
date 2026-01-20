@@ -1,7 +1,7 @@
 import { Component, OnInit, ViewChild } from '@angular/core';
 import { Observable, Subscriber } from 'rxjs';
 
-import { AcEntity, AcLayerComponent, AcNotification, ActionType, MapsManagerService } from 'angular-cesium';
+import { AcEntity, AcLayerComponent, AcNotification, ActionType, MapsManagerService } from '@greenmice/ngx-cesium';
 
 @Component({
     selector: 'czml-layer-example',

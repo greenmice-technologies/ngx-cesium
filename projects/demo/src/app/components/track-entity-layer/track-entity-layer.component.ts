@@ -10,7 +10,7 @@ import {
   MapEventsManagerService,
   PickOptions,
   SceneMode
-} from 'angular-cesium';
+} from '@greenmice/ngx-cesium';
 import { BehaviorSubject } from 'rxjs';
 
 const initialLocation = {

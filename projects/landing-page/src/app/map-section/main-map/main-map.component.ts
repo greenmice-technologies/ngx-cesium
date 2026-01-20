@@ -1,5 +1,5 @@
 import { AfterViewInit, Component, Input } from '@angular/core';
-import { MapsManagerService, SceneMode, ViewerConfiguration } from 'angular-cesium';
+import { MapsManagerService, SceneMode, ViewerConfiguration } from '@greenmice/ngx-cesium';
 
 @Component({
     selector: 'main-map',

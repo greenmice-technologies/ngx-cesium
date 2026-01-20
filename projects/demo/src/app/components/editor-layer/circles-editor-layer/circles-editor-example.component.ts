@@ -1,6 +1,6 @@
 import { ChangeDetectionStrategy, Component, OnInit } from '@angular/core';
 // tslint:disable-next-line:max-line-length
-import { CircleEditorObservable, CircleEditUpdate, CirclesEditorService, LabelProps } from 'angular-cesium';
+import { CircleEditorObservable, CircleEditUpdate, CirclesEditorService, LabelProps } from '@greenmice/ngx-cesium';
 
 @Component({
     selector: 'circles-editor-example',

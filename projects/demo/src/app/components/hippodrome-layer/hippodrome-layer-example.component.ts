@@ -1,6 +1,6 @@
 import { Observable, of as observableOf } from 'rxjs';
 import { Component, OnInit } from '@angular/core';
-import { AcNotification, ActionType, CesiumService } from 'angular-cesium';
+import { AcNotification, ActionType, CesiumService } from '@greenmice/ngx-cesium';
 
 @Component({
     selector: 'hippodrome-layer-example',

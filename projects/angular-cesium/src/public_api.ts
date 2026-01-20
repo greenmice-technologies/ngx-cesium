@@ -1,5 +1,5 @@
 /*
- * Public API Surface of angular-cesium
+ * Public API Surface of @greenmice/ngx-cesium
  */
 
 export * from './lib/angular-cesium/index';

@@ -3,7 +3,7 @@ import { MatDialog } from '@angular/material/dialog';
 import { MatIconRegistry } from '@angular/material/icon';
 import { MatSidenav } from '@angular/material/sidenav';
 import { DomSanitizer } from '@angular/platform-browser';
-import { DraggableToMapService, MapLayerProviderOptions, MapsManagerService } from 'angular-cesium';
+import { DraggableToMapService, MapLayerProviderOptions, MapsManagerService } from '@greenmice/ngx-cesium';
 import { AppSettingsService } from './services/app-settings-service/app-settings-service';
 
 @Component({

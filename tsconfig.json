@@ -15,10 +15,10 @@
       "node_modules/@types"
     ],
     "paths": {
-      "angular-cesium": [
+      "@greenmice/ngx-cesium": [
         "dist/angular-cesium"
       ],
-      "angular-cesium/*": [
+      "@greenmice/ngx-cesium/*": [
         "dist/angular-cesium/*"
       ],
       "core-js/es7/reflect": [

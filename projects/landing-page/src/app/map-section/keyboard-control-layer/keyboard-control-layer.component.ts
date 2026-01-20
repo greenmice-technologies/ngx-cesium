@@ -1,5 +1,5 @@
 import { Component, OnDestroy, OnInit } from '@angular/core';
-import { KeyboardAction, KeyboardControlService } from 'angular-cesium';
+import { KeyboardAction, KeyboardControlService } from '@greenmice/ngx-cesium';
 
 @Component({
     selector: 'keyboard-control-layer',

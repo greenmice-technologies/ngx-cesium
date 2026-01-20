@@ -1,5 +1,5 @@
 import { Component, ViewChild } from '@angular/core';
-import { MapLayerProviderOptions, SceneMode, ViewerConfiguration } from 'angular-cesium';
+import { MapLayerProviderOptions, SceneMode, ViewerConfiguration } from '@greenmice/ngx-cesium';
 import { AppSettingsService } from '../../services/app-settings-service/app-settings-service';
 
 @Component({

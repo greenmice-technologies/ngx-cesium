@@ -1,5 +1,5 @@
 import { AfterViewInit, Component, ViewChild } from '@angular/core';
-import { AcMapLayerProviderComponent, MapLayerProviderOptions, MapTerrainProviderOptions } from 'angular-cesium';
+import { AcMapLayerProviderComponent, MapLayerProviderOptions, MapTerrainProviderOptions } from '@greenmice/ngx-cesium';
 import { AppSettingsService } from '../../services/app-settings-service/app-settings-service';
 
 @Component({

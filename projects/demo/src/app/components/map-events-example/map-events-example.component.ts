@@ -12,7 +12,7 @@ import {
   CoordinateConverter,
   MapEventsManagerService,
   PickOptions
-} from 'angular-cesium';
+} from '@greenmice/ngx-cesium';
 
 @Component({
     selector: 'map-events-example',

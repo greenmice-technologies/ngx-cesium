@@ -1,7 +1,7 @@
 import { Component, OnInit, ViewChild } from '@angular/core';
-import { AcLayerComponent, AcNotification, ActionType, CesiumService, CoordinateConverter } from 'angular-cesium';
+import { AcLayerComponent, AcNotification, ActionType, CesiumService, CoordinateConverter } from '@greenmice/ngx-cesium';
 import { Subject } from 'rxjs';
-// import { CesiumHeatMapMaterialCreator } from 'angular-cesium';
+// import { CesiumHeatMapMaterialCreator } from '@greenmice/ngx-cesium';
 
 @Component({
     selector: 'heatmap-example',

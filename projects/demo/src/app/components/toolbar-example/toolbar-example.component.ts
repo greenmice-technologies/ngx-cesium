@@ -11,7 +11,7 @@ import {
   PolylineEditorObservable,
   RangeAndBearingComponent,
   ZoomToRectangleService
-} from 'angular-cesium';
+} from '@greenmice/ngx-cesium';
 
 @Component({
     selector: 'toolbar-example',
