@@ -1,6 +1,6 @@
 import { Injectable } from '@angular/core';
 import { JsonMapper } from '../json-mapper/json-mapper.service';
-import { Parse } from 'ngx-cesium-parser';
+import { Parse } from '../../../parser/parse';
 import { ComputationCache } from '../computation-cache/computation-cache.service';
 import { SmartAssigner } from '../smart-assigner/smart-assigner.service';
 
