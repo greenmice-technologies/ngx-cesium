@@ -1,4 +1,5 @@
 import { Injectable } from '@angular/core';
+import { configureInfoBoxSandbox } from '../../utils/configure-info-box-sandbox';
 
 @Injectable()
 export class ViewerFactory {
@@ -34,6 +35,7 @@ export class ViewerFactory {
         });
     }
 
+    configureInfoBoxSandbox(viewer);
     return viewer;
   }
 }

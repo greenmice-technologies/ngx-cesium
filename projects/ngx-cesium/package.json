@@ -1,6 +1,6 @@
 {
   "name": "@greenmice/ngx-cesium",
-  "version": "22.0.0",
+  "version": "22.0.1",
   "license": "MIT",
   "description": "Angular library for working with Cesium.",
   "author": "Greenmice Technologies",
