@@ -10,8 +10,17 @@ import {
   PolygonsEditorService,
   PolylineEditorObservable,
   RangeAndBearingComponent,
-  ZoomToRectangleService
+  ZoomToRectangleService,
+  CircleEditorObservable,
+  EllipseEditorObservable,
+  PolygonEditorObservable,
+  RectangleEditorObservable,
+  HippodromeEditorObservable,
+  PointEditorObservable
 } from '@greenmice/ngx-cesium';
+
+type EditorObservable = CircleEditorObservable | EllipseEditorObservable | PolygonEditorObservable |
+  RectangleEditorObservable | HippodromeEditorObservable | PointEditorObservable | PolylineEditorObservable;
 
 @Component({
     selector: 'toolbar-example',
@@ -30,6 +39,8 @@ import {
 export class ToolbarExampleComponent implements OnInit {
   rnb: PolylineEditorObservable;
   @ViewChild('rangeAndBearing') private rangeAndBearing: RangeAndBearingComponent;
+  
+  private editorObservables: EditorObservable[] = [];
 
   constructor(
     private cameraService: CameraService,
@@ -65,26 +76,48 @@ export class ToolbarExampleComponent implements OnInit {
   }
 
   drawPoint() {
-    this.pointEditor.create();
+    const obs = this.pointEditor.create();
+    this.editorObservables.push(obs);
   }
 
   drawCircle() {
-    this.circlesEditor.create();
+    const obs = this.circlesEditor.create();
+    this.editorObservables.push(obs);
   }
 
   drawEllipse() {
-    this.ellipsesEditor.create();
+    const obs = this.ellipsesEditor.create();
+    this.editorObservables.push(obs);
   }
 
   drawPolygon() {
-    this.polygonsEditor.create();
+    const obs = this.polygonsEditor.create();
+    this.editorObservables.push(obs);
   }
 
   drawRectangle() {
-    this.rectanglesEditor.create();
+    const obs = this.rectanglesEditor.create();
+    this.editorObservables.push(obs);
   }
 
   drawHippodrome() {
-    this.hippodromesEditor.create();
+    const obs = this.hippodromesEditor.create();
+    this.editorObservables.push(obs);
+  }
+
+  clearAll() {
+    // Dispose range and bearing
+    if (this.rnb) {
+      this.rnb.dispose();
+      this.rnb = null;
+    }
+    
+    // Dispose all editor observables
+    this.editorObservables.forEach(obs => {
+      if (obs && typeof obs.dispose === 'function') {
+        obs.dispose();
+      }
+    });
+    this.editorObservables = [];
   }
 }

@@ -35,6 +35,10 @@
                      [iconUrl]="'assets/hippodrome.svg'"
                      (onClick)="drawHippodrome()">
   </ac-toolbar-button>
+  <ac-toolbar-button matTooltip="Clear All" matTooltipPosition="right"
+                     [iconUrl]="'assets/explore-icon.svg'"
+                     (onClick)="clearAll()">
+  </ac-toolbar-button>
   <range-and-bearing #rangeAndBearing></range-and-bearing>
   <points-editor></points-editor>
   <circles-editor></circles-editor>
