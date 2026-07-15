@@ -3,6 +3,10 @@
   "compilerOptions": {
     "baseUrl": "./",
     "ignoreDeprecations": "6.0",
+    "strict": false,
+    "strictPropertyInitialization": false,
+    "strictNullChecks": false,
+    "noImplicitAny": false,
     "outDir": "./dist/out-tsc",
     "esModuleInterop": true,
     "sourceMap": true,

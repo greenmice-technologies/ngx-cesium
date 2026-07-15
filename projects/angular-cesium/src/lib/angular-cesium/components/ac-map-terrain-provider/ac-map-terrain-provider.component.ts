@@ -25,7 +25,7 @@ export class AcMapTerrainProviderComponent implements OnInit, OnChanges, OnDestr
    * refer to cesium docs for details https://cesiumjs.org/Cesium/Build/Documentation/TerrainProvider.html
    */
   @Input()
-  options: { url?: string } = {};
+  options: any = {};
 
   /**
    * the provider

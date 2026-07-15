@@ -2,7 +2,7 @@
  * Public API Surface of @greenmice/ngx-cesium
  */
 
-/// <reference path="./lib/typings/cesium/index.d.ts" />
+/// <reference path="../../../cesium-globals.d.ts" />
 
 export * from './lib/angular-cesium/index';
 // export * from './lib/heatmap/cesium-heatmap-material-creator';

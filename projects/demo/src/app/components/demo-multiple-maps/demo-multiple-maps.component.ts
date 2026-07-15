@@ -29,7 +29,7 @@ export class DemoMultipleMapsComponent implements AfterViewInit {
 
   constructor(
     private viewerConf: ViewerConfiguration,
-    private appSettingsService: AppSettingsService,
+    public appSettingsService: AppSettingsService,
     private zoomToRect: ZoomToRectangleService,
     private mapsManagerService: MapsManagerService,
   ) {

@@ -18,8 +18,8 @@
     ]
   },
   "include": [
-    "src/**/*.ts",
-    "src/**/*.d.ts"
+    "src/**/*.d.ts",
+    "../../../cesium-globals.d.ts"
   ],
   "angularCompilerOptions": {
     "skipTemplateCodegen": true,

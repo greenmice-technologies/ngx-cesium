@@ -28,7 +28,7 @@ export class AcMapLayerProviderComponent implements OnInit, OnChanges, OnDestroy
    * refer to cesium docs for details https://cesiumjs.org/Cesium/Build/Documentation/ImageryProvider.html
    */
   @Input()
-  options: { url?: string } = {};
+  options: any = {};
 
   /**
    * the provider
