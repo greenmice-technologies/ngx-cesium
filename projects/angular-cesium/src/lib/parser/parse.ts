@@ -17,7 +17,7 @@ export class Parse {
   private _calcCache: Map<string, Function> = new Map<string, Function>();
 
   /**
-   * Used to dependency inject the Angular 2 parser.
+   * Used to dependency inject the ngx-cesium expression parser.
    */
 
   constructor(@Optional() @Inject(PIPES_CONFIG) pipesConfigs: PipesConfig[][]) {

@@ -184,7 +184,7 @@
 * Support RxJs 6 
 
 ### Fixes
-* Fixed AOT compilation for angular 6, the issue was with `angular2parse` reaching angular compiler pipes.
+* Fixed AOT compilation for angular 6, the issue was with the expression parser reaching angular compiler pipes.
 * Fixed Shape editors points zIndex in 2D.  
 * Updated demo dependencies
 

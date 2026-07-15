@@ -6,7 +6,7 @@ import { AcBillboardComponent } from './components/ac-billboard/ac-billboard.com
 import { AcBillboardDescComponent } from './components/ac-billborad-desc/ac-billborad-desc.component';
 import { AcEllipseDescComponent } from './components/ac-ellipse-desc/ac-ellipse-desc.component';
 import { AcPolylineDescComponent } from './components/ac-polyline-desc/ac-polyline-desc.component';
-import { Angular2ParseModule } from '../parser/module';
+import { NgxCesiumParseModule } from '../parser/module';
 import { PIPES_CONFIG } from '../parser/parse';
 import { PixelOffsetPipe } from './pipes/pixel-offset/pixel-offset.pipe';
 import { RadiansToDegreesPipe } from './pipes/radians-to-degrees/radians-to-degrees.pipe';
@@ -69,7 +69,7 @@ import { AcRectangleComponent } from './components/ac-rectangle/ac-rectangle.com
 @NgModule({
   imports: [
     CommonModule,
-    Angular2ParseModule,
+    NgxCesiumParseModule,
     UtilsModule,
   ],
   declarations: [

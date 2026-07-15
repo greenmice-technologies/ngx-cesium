@@ -4,5 +4,5 @@
     "builds": [
       { "src": "./**", "use": "@now/static" }
     ],
-    "alias": ["angular-cesium.com"]
+    "alias": ["ngx-cesium.greenmicetechnologies.it"]
 }

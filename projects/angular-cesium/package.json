@@ -3,12 +3,13 @@
   "version": "21.1.2",
   "license": "MIT",
   "description": "Angular library for working with Cesium.",
+  "author": "Greenmice Technologies",
   "repository": "https://github.com/greenmice-technologies/angular-cesium",
   "keywords": [
     "Angular",
     "Cesium",
     "ngx-cesium",
-    "Angular2 Cesium"
+    "Angular Cesium"
   ],
   "peerDependencies": {
     "@angular/common": "^21.0.0",
