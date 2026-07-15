@@ -3,7 +3,7 @@
   "version": 1,
   "newProjectRoot": "projects",
   "projects": {
-    "angular-cesium-demo": {
+    "ngx-cesium-demo": {
       "root": "projects/demo",
       "sourceRoot": "projects/demo/src",
       "projectType": "application",
@@ -14,7 +14,7 @@
           "builder": "@angular-devkit/build-angular:application",
           "options": {
             "outputPath": {
-              "base": "dist/angular-cesium-demo"
+              "base": "dist/ngx-cesium-demo"
             },
             "index": "projects/demo/src/index.html",
             "polyfills": [
@@ -81,18 +81,18 @@
         "serve": {
           "builder": "@angular-devkit/build-angular:dev-server",
           "options": {
-            "buildTarget": "angular-cesium-demo:build"
+            "buildTarget": "ngx-cesium-demo:build"
           },
           "configurations": {
             "production": {
-              "buildTarget": "angular-cesium-demo:build:production"
+              "buildTarget": "ngx-cesium-demo:build:production"
             }
           }
         },
         "extract-i18n": {
           "builder": "@angular-devkit/build-angular:extract-i18n",
           "options": {
-            "buildTarget": "angular-cesium-demo:build"
+            "buildTarget": "ngx-cesium-demo:build"
           }
         },
         "test": {
@@ -116,30 +116,30 @@
         }
       }
     },
-    "angular-cesium": {
-      "root": "projects/angular-cesium",
-      "sourceRoot": "projects/angular-cesium/src",
+    "ngx-cesium": {
+      "root": "projects/ngx-cesium",
+      "sourceRoot": "projects/ngx-cesium/src",
       "projectType": "library",
       "prefix": "ac",
       "architect": {
         "build": {
           "builder": "@angular-devkit/build-angular:ng-packagr",
           "options": {
-            "tsConfig": "projects/angular-cesium/tsconfig.lib.json",
-            "project": "projects/angular-cesium/ng-package.json"
+            "tsConfig": "projects/ngx-cesium/tsconfig.lib.json",
+            "project": "projects/ngx-cesium/ng-package.json"
           },
           "configurations": {
             "production": {
-              "tsConfig": "projects/angular-cesium/tsconfig.lib.prod.json"
+              "tsConfig": "projects/ngx-cesium/tsconfig.lib.prod.json"
             }
           }
         },
         "test": {
           "builder": "@angular-devkit/build-angular:karma",
           "options": {
-            "main": "projects/angular-cesium/src/test.ts",
-            "tsConfig": "projects/angular-cesium/tsconfig.spec.json",
-            "karmaConfig": "projects/angular-cesium/karma.conf.js"
+            "main": "projects/ngx-cesium/src/test.ts",
+            "tsConfig": "projects/ngx-cesium/tsconfig.spec.json",
+            "karmaConfig": "projects/ngx-cesium/karma.conf.js"
           }
         }
       }

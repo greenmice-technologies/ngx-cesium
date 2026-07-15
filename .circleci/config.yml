@@ -3,12 +3,12 @@ jobs:
   build:
     docker:
       - image: circleci/node:10.16.1-browsers
-    working_directory: ~/angular-cesium
+    working_directory: ~/ngx-cesium
     steps:
       - checkout
       - run:
           name: Pre-Dependencies
-          command: mkdir -p ~/angular-cesium/artifacts
+          command: mkdir -p ~/ngx-cesium/artifacts
       - run:
           name: Install Dependencies
           command: npm install
@@ -22,4 +22,4 @@ jobs:
           name: Run bundle
           command: npm run lib:build
       - store_artifacts:
-          path: ~/angular-cesium/dist
+          path: ~/ngx-cesium/dist

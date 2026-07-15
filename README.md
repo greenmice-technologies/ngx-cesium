@@ -5,7 +5,7 @@
 
 Create amazing mapping applications using Cesium and Angular components.
 ngx-cesium is focused on high performance and simple usage.
-Check out the [repository](https://github.com/greenmice-technologies/angular-cesium#readme) and the blog post [Intro to angular-cesium](https://cesium.com/blog/2019/03/28/angular-cesium/).
+Check out the [repository](https://github.com/greenmice-technologies/ngx-cesium#readme) and the blog post [Intro to angular-cesium](https://cesium.com/blog/2019/03/28/angular-cesium/).
 
 ## Getting started
 #### If you are using Angular CLI, you can add the library using schematics
@@ -13,21 +13,21 @@ Check out the [repository](https://github.com/greenmice-technologies/angular-ces
   ```bash
   $ ng add @greenmice/ngx-cesium
   ```
-#### Manual installation details [here](https://github.com/greenmice-technologies/angular-cesium).
+#### Manual installation details [here](https://github.com/greenmice-technologies/ngx-cesium).
 
 ## Demo
-+ You can try and learn about angular-cesium from our demo.
++ You can try and learn about ngx-cesium from our demo.
 + The demo contains many examples, check out the `demo-map.component.ts` file.
 + Run: 
     ```
-    $ git clone https://github.com/greenmice-technologies/angular-cesium.git
-    $ cd angular-cesium
+    $ git clone https://github.com/greenmice-technologies/ngx-cesium.git
+    $ cd ngx-cesium
     $ yarn
     $ yarn demo:start
     $ open http://localhost:4200
     ```
 + More demos:
-  + [ngx-cesium Demo](https://github.com/greenmice-technologies/angular-cesium-demo)
+  + [ngx-cesium Demo](https://github.com/greenmice-technologies/ngx-cesium-demo)
   + [GeoStrike](http://geo-strike.com) - [Repository](https://github.com/Webiks/GeoStrike)
   + [GLO](https://glo.now.sh) - [Repository](https://github.com/sofwerx/glo-demo)
   + [Safehouse](https://github.com/sofwerx/safehouse)
@@ -64,28 +64,28 @@ Check out the [repository](https://github.com/greenmice-technologies/angular-ces
   + `props` accepts the same member options as cesium corresponding class.
   For example `ac-billboard-desc` accepts same members as [cesium Billboard](https://cesiumjs.org/refdoc.html).
 
-For better understading check out the [layer guide](https://github.com/greenmice-technologies/angular-cesium)
+For better understading check out the [layer guide](https://github.com/greenmice-technologies/ngx-cesium)
 
 ## Supported Entity types
-+ billboard - [`ac-billboard-desc`](https://greenmice-technologies.github.io/angular-cesium/components/AcBillboardDescComponent.html) / [`ac-billboard`](https://greenmice-technologies.github.io/angular-cesium/components/AcBillboardComponent.html) / [`ac-billboard-primitive-desc`](https://greenmice-technologies.github.io/angular-cesium/components/AcBillboardPrimitiveDescComponent.html) - [stackblitz](https://stackblitz.com/edit/angular-cesium-billboard-example?embed=1&file=src/app/billboard-layer-example/billboard-layer-example.component.ts)
-+ label - [`ac-label-desc`](https://greenmice-technologies.github.io/angular-cesium/components/AcLabelDescComponent.html) / [`ac-label`](https://greenmice-technologies.github.io/angular-cesium/components/AcLabelComponent.html) / [`ac-label-primitive-desc`](https://greenmice-technologies.github.io/angular-cesium/components/AcLabelPrimitiveDescComponent.html) - [stackblitz](https://stackblitz.com/edit/angular-cesium-demo-label-example?embed=1&file=src/app/label-layer-example/label-layer-example.component.ts)
-+ polyline - [`ac-polyline-desc`](https://greenmice-technologies.github.io/angular-cesium/components/AcPolylineDescComponent.html) / [`ac-polyline`](https://greenmice-technologies.github.io/angular-cesium/components/AcPolylineComponent.html) / [`ac-polyline-primitive-desc`](https://greenmice-technologies.github.io/angular-cesium/components/AcPolylinePrimitiveDescComponent.html) - [stackblitz](https://stackblitz.com/edit/angular-cesium-polyline-example?embed=1&file=src/app/polyline-layer-example/polyline-layer-example.component.ts)
-+ point - [`ac-point-desc`](https://greenmice-technologies.github.io/angular-cesium/components/AcPointDescComponent.html) / [`ac-point`](https://greenmice-technologies.github.io/angular-cesium/components/AcPointComponent.html) / [`ac-primitive-point`](https://greenmice-technologies.github.io/angular-cesium/components/AcPointPrimitiveDescComponent.html) - [stackblitz](https://stackblitz.com/edit/angular-cesium-point-example?embed=1&file=src/app/point-layer-example/mock-data-provider.service.ts)
-+ ellipse - [`ac-ellipse-desc`](https://greenmice-technologies.github.io/angular-cesium/components/AcEllipseDescComponent.html) / [`ac-ellipse`](https://greenmice-technologies.github.io/angular-cesium/components/AcEllipseComponent.html) - [stackbliz](https://stackblitz.com/edit/angular-cesium-demo-ellipse?embed=1&file=src/app/ellipse-layer/ellipse-layer-example.component.ts) - [stackblitz](https://stackblitz.com/edit/angular-cesium-demo-ellipse?embed=1&file=src/app/ellipse-layer/ellipse-layer-example.component.ts)
-+ circle - [`ac-circle-desc`](https://greenmice-technologies.github.io/angular-cesium/components/AcCircleDescComponent.html) / [`ac-circle`](https://greenmice-technologies.github.io/angular-cesium/components/AcCircleComponent.html) - [stackblitz](https://stackblitz.com/edit/angular-cesium-circle-example?embed=1&file=src/app/circle-layer-example/circle-layer-example.component.ts) *Same API as ellipse, but accepting a radius instead of semiMajorAxis and semiMinorAxis - [stackblitz](https://stackblitz.com/edit/angular-cesium-circle-example?embed=1&file=src/app/circle-layer-example/circle-layer-example.component.ts)
-+ polygon - [`ac-polygon-desc`](https://greenmice-technologies.github.io/angular-cesium/components/AcPolygonDescComponent.html) / [`ac-polygon`](https://greenmice-technologies.github.io/angular-cesium/components/AcPolygonComponent.html) - [stackblitz](https://stackblitz.com/edit/angular-cesium-polygon-example?embed=1&file=src/app/polygon-layer-example/polygon-layer-example.component.ts) 
-+ model - [`ac-model-desc`](https://greenmice-technologies.github.io/angular-cesium/components/AcModelDescComponent.html) - [stackblitz](https://stackblitz.com/edit/angular-cesium-model-example?embed=1&file=src/app/models-layer-example/models-layer-example.component.ts)
-+ box - [`ac-box-desc`](https://greenmice-technologies.github.io/angular-cesium/components/AcBoxDescComponent.html) - [stackblitz](https://stackblitz.com/edit/angular-cesium-box-example?embed=1&file=src/app/boxes-layer/boxes-layer.component.ts)
-+ corridor -[`ac-corridor-desc`](https://greenmice-technologies.github.io/angular-cesium/components/AcCorridorDescComponent.html) - [stackblitz](https://stackblitz.com/edit/angular-cesium-demo?embed=1&file=src/app/hippodrome-layer/hippodrome-layer-example.component.ts)
-+ cylinder - [`ac-cylinder-desc`](https://greenmice-technologies.github.io/angular-cesium/components/AcCylinderDescComponent.html) - [stackblitz](https://stackblitz.com/edit/angular-cesium-cylinder-example?embed=1&file=src/app/cylinder-layer-example/cylinder-layer-example.component.ts)
-+ ellipsoid - [`ac-ellipsoid-desc`](https://greenmice-technologies.github.io/angular-cesium/components/AcEllipsoidDescComponent.html) - [stackblitz](https://stackblitz.com/edit/angular-cesium-ellipsoid-example?embed=1&file=src/app/ellipsoid-layer-example/ellipsoid-layer-example.component.ts)
-+ polyline volume - [`ac-polyline-volume-desc`](https://greenmice-technologies.github.io/angular-cesium/components/AcPolylineVolumeDescComponent.html) - [stackblitz](https://stackblitz.com/edit/angular-cesium-polyline-volume-example?embed=1&file=src/app/polyline-volume-layer-example/polyline-volume-layer-example.component.ts)
-+ wall - [`ac-wall-desc`](https://greenmice-technologies.github.io/angular-cesium/components/AcWallDescComponent.html) - [stackblitz](https://stackblitz.com/edit/angular-cesium-wall-example?embed=1&file=src/app/wall-layer-example/wall-layer-example.component.ts)
-+ rectangle -[`ac-rectangle-decc`](https://greenmice-technologies.github.io/angular-cesium/components/AcRectangleDescComponent.html) - [stackblitz](https://stackblitz.com/edit/angular-cesium-rectangle-example?embed=1&file=src/app/rectangle-layer-example/rectangle-layer-example.component.ts)
-* html - [`ac-html-desc`](https://greenmice-technologies.github.io/angular-cesium/components/AcHtmlDescComponent.html) / [`ac-html`](https://greenmice-technologies.github.io/angular-cesium/components/AcHtmlComponent.html) - [stackblitz](https://stackblitz.com/edit/angular-cesium-html-example?embed=1&file=src/app/html-layer/html-example.component.ts)
-+ arc -[`ac-arc-dec`](https://greenmice-technologies.github.io/angular-cesium/components/AcArcDescComponent.html) - [stackblitz](https://stackblitz.com/edit/angular-cesium-arc-example?embed=1&file=src/app/arc-layer/arc-layer-example.component.ts)
-* array - [`ac-array-desc`](https://greenmice-technologies.github.io/angular-cesium/components/AcArrayDescComponent.html) - [stackblitz](https://stackblitz.com/edit/angular-cesium-demo-arrays?embed=1&file=src/app/entities-with-arrays/entities-with-arrays-example.component.ts)
-* czmlPacket - [`ac-czml-desc`](https://greenmice-technologies.github.io/angular-cesium/components/AcCzmlDescComponent.html)
++ billboard - [`ac-billboard-desc`](https://greenmice-technologies.github.io/ngx-cesium/components/AcBillboardDescComponent.html) / [`ac-billboard`](https://greenmice-technologies.github.io/ngx-cesium/components/AcBillboardComponent.html) / [`ac-billboard-primitive-desc`](https://greenmice-technologies.github.io/ngx-cesium/components/AcBillboardPrimitiveDescComponent.html) - [stackblitz](https://stackblitz.com/edit/angular-cesium-billboard-example?embed=1&file=src/app/billboard-layer-example/billboard-layer-example.component.ts)
++ label - [`ac-label-desc`](https://greenmice-technologies.github.io/ngx-cesium/components/AcLabelDescComponent.html) / [`ac-label`](https://greenmice-technologies.github.io/ngx-cesium/components/AcLabelComponent.html) / [`ac-label-primitive-desc`](https://greenmice-technologies.github.io/ngx-cesium/components/AcLabelPrimitiveDescComponent.html) - [stackblitz](https://stackblitz.com/edit/angular-cesium-demo-label-example?embed=1&file=src/app/label-layer-example/label-layer-example.component.ts)
++ polyline - [`ac-polyline-desc`](https://greenmice-technologies.github.io/ngx-cesium/components/AcPolylineDescComponent.html) / [`ac-polyline`](https://greenmice-technologies.github.io/ngx-cesium/components/AcPolylineComponent.html) / [`ac-polyline-primitive-desc`](https://greenmice-technologies.github.io/ngx-cesium/components/AcPolylinePrimitiveDescComponent.html) - [stackblitz](https://stackblitz.com/edit/angular-cesium-polyline-example?embed=1&file=src/app/polyline-layer-example/polyline-layer-example.component.ts)
++ point - [`ac-point-desc`](https://greenmice-technologies.github.io/ngx-cesium/components/AcPointDescComponent.html) / [`ac-point`](https://greenmice-technologies.github.io/ngx-cesium/components/AcPointComponent.html) / [`ac-primitive-point`](https://greenmice-technologies.github.io/ngx-cesium/components/AcPointPrimitiveDescComponent.html) - [stackblitz](https://stackblitz.com/edit/angular-cesium-point-example?embed=1&file=src/app/point-layer-example/mock-data-provider.service.ts)
++ ellipse - [`ac-ellipse-desc`](https://greenmice-technologies.github.io/ngx-cesium/components/AcEllipseDescComponent.html) / [`ac-ellipse`](https://greenmice-technologies.github.io/ngx-cesium/components/AcEllipseComponent.html) - [stackbliz](https://stackblitz.com/edit/angular-cesium-demo-ellipse?embed=1&file=src/app/ellipse-layer/ellipse-layer-example.component.ts) - [stackblitz](https://stackblitz.com/edit/angular-cesium-demo-ellipse?embed=1&file=src/app/ellipse-layer/ellipse-layer-example.component.ts)
++ circle - [`ac-circle-desc`](https://greenmice-technologies.github.io/ngx-cesium/components/AcCircleDescComponent.html) / [`ac-circle`](https://greenmice-technologies.github.io/ngx-cesium/components/AcCircleComponent.html) - [stackblitz](https://stackblitz.com/edit/angular-cesium-circle-example?embed=1&file=src/app/circle-layer-example/circle-layer-example.component.ts) *Same API as ellipse, but accepting a radius instead of semiMajorAxis and semiMinorAxis - [stackblitz](https://stackblitz.com/edit/angular-cesium-circle-example?embed=1&file=src/app/circle-layer-example/circle-layer-example.component.ts)
++ polygon - [`ac-polygon-desc`](https://greenmice-technologies.github.io/ngx-cesium/components/AcPolygonDescComponent.html) / [`ac-polygon`](https://greenmice-technologies.github.io/ngx-cesium/components/AcPolygonComponent.html) - [stackblitz](https://stackblitz.com/edit/angular-cesium-polygon-example?embed=1&file=src/app/polygon-layer-example/polygon-layer-example.component.ts) 
++ model - [`ac-model-desc`](https://greenmice-technologies.github.io/ngx-cesium/components/AcModelDescComponent.html) - [stackblitz](https://stackblitz.com/edit/angular-cesium-model-example?embed=1&file=src/app/models-layer-example/models-layer-example.component.ts)
++ box - [`ac-box-desc`](https://greenmice-technologies.github.io/ngx-cesium/components/AcBoxDescComponent.html) - [stackblitz](https://stackblitz.com/edit/angular-cesium-box-example?embed=1&file=src/app/boxes-layer/boxes-layer.component.ts)
++ corridor -[`ac-corridor-desc`](https://greenmice-technologies.github.io/ngx-cesium/components/AcCorridorDescComponent.html) - [stackblitz](https://stackblitz.com/edit/angular-cesium-demo?embed=1&file=src/app/hippodrome-layer/hippodrome-layer-example.component.ts)
++ cylinder - [`ac-cylinder-desc`](https://greenmice-technologies.github.io/ngx-cesium/components/AcCylinderDescComponent.html) - [stackblitz](https://stackblitz.com/edit/angular-cesium-cylinder-example?embed=1&file=src/app/cylinder-layer-example/cylinder-layer-example.component.ts)
++ ellipsoid - [`ac-ellipsoid-desc`](https://greenmice-technologies.github.io/ngx-cesium/components/AcEllipsoidDescComponent.html) - [stackblitz](https://stackblitz.com/edit/angular-cesium-ellipsoid-example?embed=1&file=src/app/ellipsoid-layer-example/ellipsoid-layer-example.component.ts)
++ polyline volume - [`ac-polyline-volume-desc`](https://greenmice-technologies.github.io/ngx-cesium/components/AcPolylineVolumeDescComponent.html) - [stackblitz](https://stackblitz.com/edit/angular-cesium-polyline-volume-example?embed=1&file=src/app/polyline-volume-layer-example/polyline-volume-layer-example.component.ts)
++ wall - [`ac-wall-desc`](https://greenmice-technologies.github.io/ngx-cesium/components/AcWallDescComponent.html) - [stackblitz](https://stackblitz.com/edit/angular-cesium-wall-example?embed=1&file=src/app/wall-layer-example/wall-layer-example.component.ts)
++ rectangle -[`ac-rectangle-decc`](https://greenmice-technologies.github.io/ngx-cesium/components/AcRectangleDescComponent.html) - [stackblitz](https://stackblitz.com/edit/angular-cesium-rectangle-example?embed=1&file=src/app/rectangle-layer-example/rectangle-layer-example.component.ts)
+* html - [`ac-html-desc`](https://greenmice-technologies.github.io/ngx-cesium/components/AcHtmlDescComponent.html) / [`ac-html`](https://greenmice-technologies.github.io/ngx-cesium/components/AcHtmlComponent.html) - [stackblitz](https://stackblitz.com/edit/angular-cesium-html-example?embed=1&file=src/app/html-layer/html-example.component.ts)
++ arc -[`ac-arc-dec`](https://greenmice-technologies.github.io/ngx-cesium/components/AcArcDescComponent.html) - [stackblitz](https://stackblitz.com/edit/angular-cesium-arc-example?embed=1&file=src/app/arc-layer/arc-layer-example.component.ts)
+* array - [`ac-array-desc`](https://greenmice-technologies.github.io/ngx-cesium/components/AcArrayDescComponent.html) - [stackblitz](https://stackblitz.com/edit/angular-cesium-demo-arrays?embed=1&file=src/app/entities-with-arrays/entities-with-arrays-example.component.ts)
+* czmlPacket - [`ac-czml-desc`](https://greenmice-technologies.github.io/ngx-cesium/components/AcCzmlDescComponent.html)
 
 ## Map Events
 `MapEventsManagerService` is a util service for managing all the map events (Click, Mouse_up...), it expose easy API for entity selection, event priority management
@@ -114,7 +114,7 @@ export class SomeComponent{
 }
 ```
 
-For further details check the [map events guide](https://github.com/greenmice-technologies/angular-cesium)
+For further details check the [map events guide](https://github.com/greenmice-technologies/ngx-cesium)
 
 ### Map layers
 With ngx-cesium you can define your map provider in a declarative way using `ac-map-layer-provider` :
@@ -140,7 +140,7 @@ With ngx-cesium you can define your map provider in a declarative way using `ac-
    </ac-3d-tile-layer>
 ```
 ### Multiple maps support
-ngx-cesium supports integration of multiple maps, for more details [here](https://github.com/greenmice-technologies/angular-cesium)
+ngx-cesium supports integration of multiple maps, for more details [here](https://github.com/greenmice-technologies/ngx-cesium)
 
 ### MapLayerProviderOptions Updates
 `MapboxStyleImageryProvider` has been added to `MapLayerProviderOptions` for mapBox styles support. 
@@ -170,7 +170,7 @@ Template Usage:
 ```
 
 ### Camera
-#### [Camera Keyboard Control Service](https://github.com/greenmice-technologies/angular-cesium)
+#### [Camera Keyboard Control Service](https://github.com/greenmice-technologies/ngx-cesium)
 Service that manages keyboard keys and execute actions per request. Inject the keyboard control service into any layer, under your ac-map component, And defined you keyboard handlers using setKeyboardControls.
 ```javascript
  this.keyboardControlService.setKeyboardControls({
@@ -181,12 +181,12 @@ Service that manages keyboard keys and execute actions per request. Inject the k
     },
 
 ```
-#### [CameraService](https://github.com/greenmice-technologies/angular-cesium)
+#### [CameraService](https://github.com/greenmice-technologies/ngx-cesium)
 Util service that wraps cesium camera, exposes the scene's camera and screenSpaceCameraController.
 
 
 ### MapsManagerService
-ngx-cesium extends cesium api and expose additional features, but if you want to use pure cesium api you can use [MapsManagerService](https://greenmice-technologies.github.io/angular-cesium/injectables/MapsManagerService.html) to receive cesium [viewer](https://cesiumjs.org/Cesium/Build/Documentation/Viewer.html) or any other util service that was created by `ac-map`.
+ngx-cesium extends cesium api and expose additional features, but if you want to use pure cesium api you can use [MapsManagerService](https://greenmice-technologies.github.io/ngx-cesium/injectables/MapsManagerService.html) to receive cesium [viewer](https://cesiumjs.org/Cesium/Build/Documentation/Viewer.html) or any other util service that was created by `ac-map`.
 ```typescript
 class MyComp {
 constructor(mapsManagerService: MapsManagerService)
@@ -197,29 +197,29 @@ constructor(mapsManagerService: MapsManagerService)
 ```
 `MapsManagerService` manages all of the maps. The service exposes a `getMap()` function that can be used to retrieve a specific map by id.
 
-#### [ZoomToRectangleService](https://github.com/greenmice-technologies/angular-cesium)
+#### [ZoomToRectangleService](https://github.com/greenmice-technologies/ngx-cesium)
 A service that is used to activate a zooming tool that enables the user to draw a rectangle over the map and zoom into the drawn rectangle
 
 ### Geometry Editors And Widgets
-Part of `AngularCesiumWidgetsModule` are useful geometry editors tool:
-+ [`CirlcesEditorService`](https://github.com/greenmice-technologies/angular-cesium) - for drawing circles
-+ [`EllipsesEditorService`](https://github.com/greenmice-technologies/angular-cesium) - for drawing ellipses and circles
-+ [`PolylinesEditorService`](https://github.com/greenmice-technologies/angular-cesium) - for drawing polylines
-+ [`PolygonsEditorService`](https://github.com/greenmice-technologies/angular-cesium) - for drawing polygons
-+ [`RectanglesEditorService`](https://github.com/greenmice-technologies/angular-cesium) - for drawing rectangles
-+ [`HippodromeEditorService`](https://github.com/greenmice-technologies/angular-cesium) - for drawing hippodromes (path in cesium)
+Part of `NgxCesiumWidgetsModule` are useful geometry editors tool:
++ [`CirlcesEditorService`](https://github.com/greenmice-technologies/ngx-cesium) - for drawing circles
++ [`EllipsesEditorService`](https://github.com/greenmice-technologies/ngx-cesium) - for drawing ellipses and circles
++ [`PolylinesEditorService`](https://github.com/greenmice-technologies/ngx-cesium) - for drawing polylines
++ [`PolygonsEditorService`](https://github.com/greenmice-technologies/ngx-cesium) - for drawing polygons
++ [`RectanglesEditorService`](https://github.com/greenmice-technologies/ngx-cesium) - for drawing rectangles
++ [`HippodromeEditorService`](https://github.com/greenmice-technologies/ngx-cesium) - for drawing hippodromes (path in cesium)
 
-Check out the [Geometry Editors Doc](https://github.com/greenmice-technologies/angular-cesium)
+Check out the [Geometry Editors Doc](https://github.com/greenmice-technologies/ngx-cesium)
 
 ### ScreenshotService
 Take screenshot of your cesium globe.
 
 ### ContextMenuService - [stackblitz](https://stackblitz.com/edit/angular-cesium-context-menu-example?embed=1&file=src/app/context-menu-layer/context-menu-layer.component.ts)
-create any custom angular component and anchor it to a map position, [context menu guide](https://github.com/greenmice-technologies/angular-cesium).
+create any custom angular component and anchor it to a map position, [context menu guide](https://github.com/greenmice-technologies/ngx-cesium).
 
 ## Documents
-+ #### Docs https://github.com/greenmice-technologies/angular-cesium
-+ #### [Api Docs](https://greenmice-technologies.github.io/angular-cesium/)
++ #### Docs https://github.com/greenmice-technologies/ngx-cesium
++ #### [Api Docs](https://greenmice-technologies.github.io/ngx-cesium/)
 
 ## License
 [Mit License](https://opensource.org/licenses/MIT)

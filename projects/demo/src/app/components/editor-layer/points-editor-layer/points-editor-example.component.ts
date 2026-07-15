@@ -11,7 +11,7 @@ import {
   PointEditUpdate,
   PointsEditorService
 } from '@greenmice/ngx-cesium';
-import { defaultLabelProps } from 'projects/angular-cesium/src/public_api';
+import { defaultLabelProps } from 'projects/ngx-cesium/src/public_api';
 
 @Component({
     selector: 'points-editor-example',

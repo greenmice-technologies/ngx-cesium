@@ -24,4 +24,4 @@ Instructions for how the issue can be reproduced by a maintainer or contributor.
 -->
 
 **Version**
-- angular-cesium@<version number>
+- ngx-cesium@<version number>
