@@ -26,8 +26,6 @@ export class ViewerConfiguration {
     return this._viewerOptions;
   }
 
-  Ï;
-
   getNextViewerOptions(): object | object[] {
     if (this._viewerOptions instanceof Array) {
       return this._viewerOptions[this.nextViewerOptionsIndex++];

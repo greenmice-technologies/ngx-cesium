@@ -1,4 +1,4 @@
-import { EventEmitter, Injectable } from '@angular/core';
+import { EventEmitter, Injectable, Type } from '@angular/core';
 import { Cartesian3 } from '../../models/cartesian3';
 import { ContextMenuOptions } from '../../models/context-menu-options';
 import { MapEventsManagerService } from '../map-events-mananger/map-events-manager';
@@ -43,7 +43,7 @@ export class ContextMenuService {
   private _showContextMenu = false;
   private _options: ContextMenuOptions;
   private _position: Cartesian3;
-  private _content: BasicContextMenu;
+  private _content: Type<BasicContextMenu>;
   private mapEventsManager: MapEventsManagerService;
   private leftClickRegistration: DisposableObservable<any>;
   private leftClickSubscription: Subscription;
@@ -71,7 +71,7 @@ export class ContextMenuService {
     return this._position;
   }
 
-  get content(): BasicContextMenu {
+  get content(): Type<BasicContextMenu> {
     return this._content;
   }
 
@@ -88,7 +88,7 @@ export class ContextMenuService {
     this.mapEventsManager = mapEventsManager;
   }
 
-  open<D>(contentComponent: any, position: Cartesian3, options: ContextMenuOptions<D> = {}) {
+  open<D>(contentComponent: Type<BasicContextMenu>, position: Cartesian3, options: ContextMenuOptions<D> = {}) {
     this.close();
     this._content = contentComponent;
     this._position = position;

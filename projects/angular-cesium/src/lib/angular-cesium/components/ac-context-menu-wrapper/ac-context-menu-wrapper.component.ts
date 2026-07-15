@@ -2,7 +2,6 @@ import {
   ChangeDetectionStrategy,
   ChangeDetectorRef,
   Component,
-  ComponentFactoryResolver,
   OnDestroy,
   OnInit,
   ViewChild,
@@ -58,8 +57,7 @@ export class AcContextMenuWrapperComponent implements OnInit, OnDestroy {
   @ViewChild('contextMenuContainer', { read: ViewContainerRef }) viewContainerRef: ViewContainerRef;
 
   constructor(public contextMenuService: ContextMenuService,
-              private cd: ChangeDetectorRef,
-              private componentFactoryResolver: ComponentFactoryResolver) {
+              private cd: ChangeDetectorRef) {
   }
 
   ngOnInit() {
@@ -67,10 +65,9 @@ export class AcContextMenuWrapperComponent implements OnInit, OnDestroy {
       this.contextMenuService.contextMenuChangeNotifier.subscribe(() => this.cd.detectChanges());
     this.contextMenuOpenSubscription =
       this.contextMenuService.onOpen.subscribe(() => {
-        const componentFactory = this.componentFactoryResolver.resolveComponentFactory(this.contextMenuService.content as any);
         this.viewContainerRef.clear();
-        const componentRef = this.viewContainerRef.createComponent(componentFactory);
-        (componentRef.instance as BasicContextMenu).data = this.contextMenuService.options.data;
+        const componentRef = this.viewContainerRef.createComponent(this.contextMenuService.content);
+        componentRef.instance.data = this.contextMenuService.options.data;
         this.cd.detectChanges();
       });
   }

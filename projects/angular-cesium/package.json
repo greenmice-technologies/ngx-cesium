@@ -1,6 +1,6 @@
 {
   "name": "@greenmice/ngx-cesium",
-  "version": "21.1.2",
+  "version": "22.0.0",
   "license": "MIT",
   "description": "Angular library for working with Cesium.",
   "author": "Greenmice Technologies",
@@ -12,8 +12,8 @@
     "Angular Cesium"
   ],
   "peerDependencies": {
-    "@angular/common": "^21.0.0",
-    "@angular/core": "^21.0.0",
+    "@angular/common": "^22.0.0",
+    "@angular/core": "^22.0.0",
     "cesium": ">= 1.48.0"
   },
   "dependencies": {
